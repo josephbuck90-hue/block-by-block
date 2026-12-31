@@ -52,6 +52,7 @@ The whole game is a single `index.html` file with no build step.
 - **Trap House:** every map has one. It holds the most cash of any business, but each pickup brings heavy heat.
 - **The Stroll:** a stretch of sidewalk, not a building, where a few women wave down passing cars; drivers pull over and one walks up to the window. Its cash builds back up on its own, fastest after dark, but every pickup draws heavy vice heat.
 - **Random starts:** hideouts land in different spots every map, spread apart and never next to the police station.
+- **Plays on phones and tablets:** open the link in a mobile browser. Tap to select and give orders, drag to pan, pinch to zoom, hold and drag to box-select. Turn the phone sideways for the full layout; on Android the Full button goes full screen, and on iPhone you can add it to the Home Screen.
 - **City events:** armored trucks to rob, parades, blackouts, police crackdowns, truces and payday at a business.
 - **Day and night:** matches start at dusk and roll through night, dawn and day. You see less at night.
 - **City layouts:** Classic, Random, Downtown, Industrial and Waterfront.

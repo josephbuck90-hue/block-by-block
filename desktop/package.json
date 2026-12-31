@@ -1,7 +1,7 @@
 {
   "name": "block-by-block",
   "productName": "Concrete Empire",
-  "version": "0.15.0",
+  "version": "0.16.0",
   "description": "A gangland real-time strategy game.",
   "author": "Joseph Buck",
   "main": "main.js",
